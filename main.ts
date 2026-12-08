@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // BTC tomorrow: one committed call in 1-2 sentences, at most 400 characters.
 const ENTRY =
-  "BTC rises to $49,200 tomorrow as holding above $47,000 after yesterday's breakout draws momentum buyers and forces short covering into thin offers. The call fails on a 1-hour close below $46,400.";
+  "BTC climbs to $49,200 tomorrow: holding above $47,000 after yesterday's breakout pulls in momentum buyers and squeezes shorts into thin offers. Invalidation: a 1-hour close below $46,400.";
 const MAX = 400;
 
 function validate(s: string): void {
